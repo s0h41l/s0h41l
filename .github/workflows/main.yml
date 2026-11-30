@@ -20,8 +20,8 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
       - name: Commit & Push
         run: |
-          git config user.name github-actions
-          git config user.email github-actions@github.com
+          git config user.name s0h41l
+          git config user.email kh4nz4d4@gmail.com
           git add -A .
           if git commit -m "commit map generated :beers:"; then
             git push
